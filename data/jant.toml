@@ -1,6 +1,6 @@
 format = "jant-site"
 version = 4
-generated_at = "2026-11-27T01:02:53.000Z"
+generated_at = "2026-12-01T09:12:30.000Z"
 site_name = "Jianbo"
 site_description = ""
 site_language = "zh-Hans"
@@ -132,7 +132,7 @@ slug = "guitar"
 title = "Guitar"
 description_html = "<p>收集一些吉他谱</p>"
 entry_count = 6
-recent_activity_label = "6d ago"
+recent_activity_label = "Nov 20"
 recent_activity_iso = "2026-11-20T14:33:28.000Z"
 
 [[directory]]
@@ -167,9 +167,9 @@ type = "collection"
 sequence = "08"
 slug = "links"
 title = "Links"
-entry_count = 1
-recent_activity_label = "May 14"
-recent_activity_iso = "2026-05-14T01:26:00.000Z"
+entry_count = 2
+recent_activity_label = "1m ago"
+recent_activity_iso = "2026-12-01T09:12:29.000Z"
 
 [[directory]]
 type = "collection"
@@ -187,7 +187,7 @@ sequence = "10"
 slug = "translations"
 title = "Translations"
 entry_count = 2
-recent_activity_label = "19h ago"
+recent_activity_label = "5d ago"
 recent_activity_iso = "2026-11-26T05:10:39.000Z"
 
 [[directory]]
