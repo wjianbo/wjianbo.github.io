@@ -1,6 +1,6 @@
 format = "jant-site"
 version = 4
-generated_at = "2026-12-03T14:38:53.000Z"
+generated_at = "2026-12-06T12:28:50.000Z"
 site_name = "Jianbo"
 site_description = ""
 site_language = "zh-Hans"
@@ -112,7 +112,7 @@ sequence = "02"
 slug = "books"
 title = "Books"
 entry_count = 7
-recent_activity_label = "1m ago"
+recent_activity_label = "2d ago"
 recent_activity_iso = "2026-12-03T14:38:53.000Z"
 
 [[directory]]
@@ -168,7 +168,7 @@ sequence = "08"
 slug = "links"
 title = "Links"
 entry_count = 2
-recent_activity_label = "2d ago"
+recent_activity_label = "5d ago"
 recent_activity_iso = "2026-12-01T09:12:29.000Z"
 
 [[directory]]
@@ -187,7 +187,7 @@ sequence = "10"
 slug = "translations"
 title = "Translations"
 entry_count = 2
-recent_activity_label = "7d ago"
+recent_activity_label = "Nov 26"
 recent_activity_iso = "2026-11-26T05:10:39.000Z"
 
 [[directory]]
