@@ -18,11 +18,6 @@ collections:
     collected_at: "2026-07-21T23:51:37.000Z"
     position: 0
     pinned_at: null
-  - slug: "now"
-    title: "Now"
-    collected_at: "2026-07-22T23:05:55.000Z"
-    position: 1
-    pinned_at: null
 last_activity_at: "2026-07-22T10:15:51.000Z"
 ---
 
