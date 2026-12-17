@@ -5,6 +5,8 @@ date: "2026-10-07T14:26:26.000Z"
 updated: "2026-12-17T14:04:07.000Z"
 slug: "xi-guan-bei-hou-de-yi-lao-yong-yi"
 type: "post"
+aliases:
+  - "/hlmcc/"
 feed_id: "https://jianbo.jant.blog/xi-guan-bei-hou-de-yi-lao-yong-yi"
 format: "note"
 status: "published"
@@ -16,6 +18,7 @@ collections:
     collected_at: "2026-10-07T14:26:26.000Z"
     position: 0
     pinned_at: null
+last_activity_at: "2026-12-17T14:11:24.000Z"
 ---
 
 我们总以为习惯很重要。
