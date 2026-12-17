@@ -4,6 +4,8 @@ title: "灵魂故乡或是心灵故乡"
 date: "2026-12-03T14:38:53.000Z"
 slug: "ling-hun-gu-xiang-huo-shi-xin-ling-gu-xiang"
 type: "post"
+aliases:
+  - "/rowpw/"
 feed_id: "https://jianbo.jant.blog/ling-hun-gu-xiang-huo-shi-xin-ling-gu-xiang"
 format: "note"
 status: "published"
@@ -16,6 +18,7 @@ collections:
     collected_at: "2026-12-03T14:38:53.000Z"
     position: 0
     pinned_at: null
+last_activity_at: "2026-12-17T15:00:27.000Z"
 ---
 
 小川系在《针与线》（中文版书名《岁月的针脚》）中写道，如果说拉脱维亚是我的灵魂故乡，那么柏林就是我的心灵故乡。
