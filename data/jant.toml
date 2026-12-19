@@ -1,6 +1,6 @@
 format = "jant-site"
 version = 4
-generated_at = "2026-12-18T16:38:09.000Z"
+generated_at = "2026-12-19T13:44:33.000Z"
 site_name = "Jianbo"
 site_description = ""
 site_language = "zh-Hans"
@@ -160,7 +160,7 @@ slug = "wishlist"
 title = "Wishlist"
 description_html = "<p>物欲</p>"
 entry_count = 4
-recent_activity_label = "6d ago"
+recent_activity_label = "7d ago"
 recent_activity_iso = "2026-12-11T22:56:08.000Z"
 
 [[directory]]
