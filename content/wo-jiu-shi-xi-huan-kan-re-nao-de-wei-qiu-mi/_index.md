@@ -16,6 +16,7 @@ collections:
     collected_at: "2026-06-14T22:35:59.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 我就是喜欢看热闹的伪球迷。

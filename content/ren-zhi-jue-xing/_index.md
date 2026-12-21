@@ -19,6 +19,7 @@ collections:
     position: 0
     pinned_at: null
 last_activity_at: "2026-08-05T12:49:12.000Z"
+language: "zh-Hans"
 ---
 
 > 人生是一场消除模糊的比赛。

@@ -17,6 +17,7 @@ collections:
     collected_at: "2026-10-07T14:21:17.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 坚持跑步的理由不过一丝半点，中断跑步的理由却总是很多。

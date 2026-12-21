@@ -17,6 +17,7 @@ collections:
     collected_at: "2026-08-04T22:52:26.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 看完《刃牙道：无敌武士》，我很向往那种沉迷于一件事的境界。

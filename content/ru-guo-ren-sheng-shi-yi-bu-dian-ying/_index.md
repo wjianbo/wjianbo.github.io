@@ -16,6 +16,7 @@ collections:
     collected_at: "2026-10-07T14:22:32.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 读《書く者の教科書》时，作者把书籍的编辑比作电影的剪辑。

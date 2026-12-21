@@ -26,6 +26,7 @@ media:
     original_name: "image.webp"
     mime_type: "image/webp"
     size: 19600
+language: "zh-Hans"
 ---
 
 

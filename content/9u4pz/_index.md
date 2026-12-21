@@ -20,6 +20,7 @@ collections:
     position: 0
     pinned_at: null
 last_activity_at: "2026-05-17T01:54:24.000Z"
+language: "zh-Hans"
 ---
 
 最近在重温日剧《悠长假期》。

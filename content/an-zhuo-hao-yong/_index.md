@@ -17,6 +17,7 @@ collections:
     collected_at: "2026-12-10T02:53:48.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 最近换了新手机，Nothing Phone (3a) Lite。虽然去年就开始用电子墨水屏的安卓机，但因为屏幕的限制没有深度使用。这次才换了新手机不到一周，就发现了安卓的许多好处。

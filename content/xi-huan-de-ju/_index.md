@@ -9,6 +9,7 @@ format: "note"
 status: "published"
 visibility: "public"
 summary_text: "《古相思曲》——看过为数不多的穿越剧。"
+language: "zh-Hans"
 ---
 
 - 《古相思曲》——看过为数不多的穿越剧。

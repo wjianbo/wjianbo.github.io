@@ -21,6 +21,7 @@ collections:
     collected_at: "2026-10-07T14:11:11.000Z"
     position: 1
     pinned_at: null
+language: "zh-Hans"
 ---
 
 看到草地中间一对父女和一只狗。

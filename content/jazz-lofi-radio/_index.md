@@ -17,6 +17,7 @@ collections:
     collected_at: "2026-11-06T01:45:26.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 工作时的背景音乐

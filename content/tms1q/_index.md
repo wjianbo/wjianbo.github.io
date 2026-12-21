@@ -24,6 +24,7 @@ media:
     original_name: "image.jpg"
     mime_type: "image/jpeg"
     size: 359014
+language: "zh-Hans"
 ---
 
 

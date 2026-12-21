@@ -19,6 +19,7 @@ collections:
     position: 0
     pinned_at: null
 last_activity_at: "2026-12-17T14:11:24.000Z"
+language: "zh-Hans"
 ---
 
 我们总以为习惯很重要。

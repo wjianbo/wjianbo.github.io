@@ -19,6 +19,7 @@ collections:
     position: 0
     pinned_at: null
 last_activity_at: "2026-07-21T06:22:08.000Z"
+language: "zh-Hans"
 ---
 
 > 做节目第一条，自己要兴奋。

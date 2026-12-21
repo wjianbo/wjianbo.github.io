@@ -35,6 +35,7 @@ media:
     original_name: "telegram-photo-63.jpg"
     mime_type: "image/jpeg"
     size: 33470
+language: "zh-Hans"
 ---
 
 很惭愧，我自己都很少用自己做的 life note app 了，最近主要用 chatgpt 记录宝宝的奶量。

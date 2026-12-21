@@ -19,6 +19,7 @@ collections:
     position: 0
     pinned_at: null
 last_activity_at: "2026-07-22T10:15:51.000Z"
+language: "zh-Hans"
 ---
 
 这是《最后一次相遇，我们只谈喜悦》里提到的练习。

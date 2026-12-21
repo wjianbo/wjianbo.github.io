@@ -16,6 +16,7 @@ collections:
     collected_at: "2026-10-07T13:39:22.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 有一次想改微博的登录手机号，顺便翻了一下以前的微博，删了一百多条。很多转发的原博已经删除，或者只剩半年可见。

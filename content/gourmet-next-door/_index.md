@@ -17,6 +17,7 @@ collections:
     collected_at: "2026-08-01T16:01:08.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 真希听房东说，隔壁那间空了很久的房间终于住进了新房客。

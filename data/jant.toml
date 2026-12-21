@@ -1,11 +1,11 @@
 format = "jant-site"
 version = 4
-generated_at = "2026-12-20T16:15:52.000Z"
+generated_at = "2026-12-21T01:41:22.000Z"
 site_name = "Jianbo"
 site_description = ""
 site_language = "zh-Hans"
-multilingual_enabled = false
-additional_languages = ""
+multilingual_enabled = true
+additional_languages = "ja"
 main_rss_feed = "featured"
 time_zone = "Asia/Tokyo"
 archive_default_layout = "list"

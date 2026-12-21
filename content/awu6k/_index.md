@@ -8,6 +8,7 @@ format: "note"
 status: "published"
 visibility: "public"
 summary_text: "所有想法都要实现。 只有实现以后你才知道，那并非你想要的。"
+language: "zh-Hans"
 ---
 
 所有想法都要实现。

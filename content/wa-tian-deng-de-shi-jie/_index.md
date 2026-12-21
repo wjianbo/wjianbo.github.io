@@ -17,6 +17,7 @@ collections:
     collected_at: "2026-05-17T00:57:26.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 推荐一个很适合学习日语、也适合喜欢文学的人听的频道。  

@@ -15,6 +15,7 @@ collections:
     collected_at: "2026-05-26T12:10:35.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 我感觉，AI 生成或润色过的内容还是很容易识别的。一旦我察觉到 AI 的气息，我就会马上退出。这里面当然会有误判。但无所谓。

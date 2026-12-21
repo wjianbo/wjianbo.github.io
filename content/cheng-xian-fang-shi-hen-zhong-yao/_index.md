@@ -16,6 +16,7 @@ collections:
     collected_at: "2026-10-07T13:35:49.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 有一个好的呈现方式，人就忍不住更多地创作。

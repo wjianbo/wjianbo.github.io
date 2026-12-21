@@ -16,6 +16,7 @@ collections:
     collected_at: "2026-10-07T14:08:29.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 跑步回来的路上看了一会儿棒球。

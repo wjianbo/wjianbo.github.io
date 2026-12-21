@@ -8,6 +8,7 @@ format: "note"
 status: "published"
 visibility: "public"
 summary_text: "该怎么形容我们住在乡下呢？就是「准急」到了我们这站就变成了「各停」。而「急行」会直接略过。"
+language: "zh-Hans"
 ---
 
 该怎么形容我们住在乡下呢？就是「准急」到了我们这站就变成了「各停」。而「急行」会直接略过。

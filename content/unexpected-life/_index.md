@@ -21,6 +21,7 @@ collections:
     collected_at: "2026-06-09T15:34:38.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 2006 年，我还在读大学。

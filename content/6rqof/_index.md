@@ -19,6 +19,7 @@ media:
     original_name: "BA11FF57-C783-49E0-9D0D-EC57DE45F068.jpg"
     mime_type: "image/jpeg"
     size: 724986
+language: "zh-Hans"
 ---
 
 看完《银河的一票》，我愿称之为一部政治童话。

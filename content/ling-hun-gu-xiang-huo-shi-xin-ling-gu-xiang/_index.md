@@ -19,6 +19,7 @@ collections:
     position: 0
     pinned_at: null
 last_activity_at: "2026-12-17T15:00:27.000Z"
+language: "zh-Hans"
 ---
 
 小川系在《针与线》（中文版书名《岁月的针脚》）中写道，如果说拉脱维亚是我的灵魂故乡，那么柏林就是我的心灵故乡。

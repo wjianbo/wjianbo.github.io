@@ -15,6 +15,7 @@ collections:
     collected_at: "2026-10-07T14:27:54.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 我们总是乐观地以为明天会更好。

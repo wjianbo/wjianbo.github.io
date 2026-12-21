@@ -17,6 +17,7 @@ collections:
     collected_at: "2026-08-28T12:24:40.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 最近，这个人开始每天早上称体重。

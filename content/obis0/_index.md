@@ -14,6 +14,7 @@ collections:
     collected_at: "2026-05-23T03:47:10.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 出院回家。

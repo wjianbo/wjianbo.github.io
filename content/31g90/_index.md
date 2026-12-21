@@ -16,6 +16,7 @@ collections:
     position: 0
     pinned_at: null
 created: "2026-06-18T17:21:11.000Z"
+language: "zh-Hans"
 ---
 
 满月健诊。晶说医生有点敷衍。

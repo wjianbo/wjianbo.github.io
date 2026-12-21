@@ -17,6 +17,7 @@ collections:
     collected_at: "2026-08-29T10:35:16.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 最近，他经常问一个问题：

@@ -15,6 +15,7 @@ collections:
     collected_at: "2026-11-20T14:33:28.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 

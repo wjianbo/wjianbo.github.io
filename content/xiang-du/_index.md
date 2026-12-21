@@ -15,6 +15,7 @@ collections:
     collected_at: "2026-07-16T12:21:28.000Z"
     position: 0
     pinned_at: "2026-07-20T08:27:43.000Z"
+language: "zh-Hans"
 ---
 
 - 《看见孩子》

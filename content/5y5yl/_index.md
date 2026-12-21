@@ -15,6 +15,7 @@ collections:
     collected_at: "2026-06-06T15:42:39.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 第一次独自完成冲奶粉、喂奶、拍嗝、换尿不湿、洗奶瓶的整个流程。这样晶可以在夜里连续多睡一会儿。我觉得自己心比较大，陪娃睡的时候能比她睡得好。

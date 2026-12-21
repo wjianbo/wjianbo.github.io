@@ -27,6 +27,7 @@ media:
     original_name: "9378E5AC-2085-4355-9E4A-66EE43525A16.jpg"
     mime_type: "image/jpeg"
     size: 599530
+language: "zh-Hans"
 ---
 
 家里添了新的成员。

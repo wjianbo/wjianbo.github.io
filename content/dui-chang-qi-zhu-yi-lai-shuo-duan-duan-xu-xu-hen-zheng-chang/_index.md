@@ -16,6 +16,7 @@ collections:
     collected_at: "2026-10-07T14:25:00.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 对长期主义来说，断断续续是很正常的状态。

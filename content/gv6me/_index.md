@@ -8,6 +8,7 @@ format: "note"
 status: "published"
 visibility: "public"
 summary_text: "Let AI do the work. Let us enjoy our lives."
+language: "zh-Hans"
 ---
 
 Let AI do the work. Let us enjoy our lives.

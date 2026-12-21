@@ -14,6 +14,7 @@ collections:
     collected_at: "2026-05-15T01:17:46.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 模版会让我失去写作的兴趣。

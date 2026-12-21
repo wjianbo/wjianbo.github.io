@@ -26,6 +26,7 @@ media:
     original_name: "IMG_1316.jpg"
     mime_type: "image/jpeg"
     size: 712940
+language: "zh-Hans"
 ---
 
 后知后觉的发现《金牌得主》已经出第二季了。目前可以在 YouTube 免费观看。

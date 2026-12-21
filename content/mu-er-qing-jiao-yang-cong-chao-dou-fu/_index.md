@@ -16,6 +16,7 @@ collections:
     collected_at: "2026-10-08T03:47:37.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 食材

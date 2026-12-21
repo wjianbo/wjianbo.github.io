@@ -16,6 +16,7 @@ collections:
     collected_at: "2026-08-26T02:01:47.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 - 去现场看网球比赛

@@ -25,6 +25,7 @@ media:
     original_name: "8F55D875-EA23-4F9C-9402-A4C385C2607B.jpg"
     mime_type: "image/jpeg"
     size: 910713
+language: "zh-Hans"
 ---
 
 又到了绣球花开的季节。

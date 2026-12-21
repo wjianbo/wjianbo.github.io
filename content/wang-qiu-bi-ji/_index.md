@@ -13,6 +13,7 @@ status: "published"
 visibility: "public"
 summary_text: "和小羊、豆鸽打球。小羊指出的问题： 反手拉拍不充分，球拍没有足够的加速空间。正手击球点应该再靠前一点。发球抛球位置不稳定；身体伸展不充分，没有在最高点击球。"
 last_activity_at: "2026-08-30T13:44:46.000Z"
+language: "zh-Hans"
 ---
 
 和小羊、豆鸽打球。小羊指出的问题：

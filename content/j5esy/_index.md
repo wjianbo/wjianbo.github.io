@@ -14,6 +14,7 @@ collections:
     collected_at: "2026-05-22T03:21:23.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 泛泛而谈，不如不谈。

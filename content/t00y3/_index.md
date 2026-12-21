@@ -14,6 +14,7 @@ collections:
     collected_at: "2026-06-14T09:02:58.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 AI 不保证结果正确，这一点使它更像人类。

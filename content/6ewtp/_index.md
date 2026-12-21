@@ -14,6 +14,7 @@ collections:
     collected_at: "2026-05-26T02:26:28.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 欢迎来到这个五彩缤纷、五味杂陈的世界。🌈

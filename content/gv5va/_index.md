@@ -26,6 +26,7 @@ media:
     original_name: "5077CEE8-D2EB-4E13-BF1E-52CFE7D8502F.jpg"
     mime_type: "image/jpeg"
     size: 425588
+language: "zh-Hans"
 ---
 
 已经有了双下巴。

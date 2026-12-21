@@ -16,6 +16,7 @@ collections:
     collected_at: "2026-07-11T02:24:34.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 - 《独一无二的姆明》

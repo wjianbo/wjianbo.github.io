@@ -15,6 +15,7 @@ collections:
     collected_at: "2026-05-22T20:34:04.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 出院前一晚，医院准备了庆祝晚餐。

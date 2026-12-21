@@ -21,6 +21,7 @@ collections:
     collected_at: "2026-11-26T06:13:59.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 每次到了该换手帐的季节（虽然我并没有在用手帐），我就想起几年前从泽木耕太郎的书中读到的故事。

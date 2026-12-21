@@ -25,6 +25,7 @@ media:
     original_name: "IMG_1602.jpg"
     mime_type: "image/jpeg"
     size: 398205
+language: "zh-Hans"
 ---
 
 

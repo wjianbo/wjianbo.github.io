@@ -14,6 +14,7 @@ collections:
     collected_at: "2026-05-25T14:22:43.000Z"
     position: 0
     pinned_at: null
+language: "zh-Hans"
 ---
 
 事情要一件一件做。没错。

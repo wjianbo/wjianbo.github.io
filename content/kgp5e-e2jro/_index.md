@@ -20,6 +20,7 @@ collections:
     position: 0
     pinned_at: null
 last_activity_at: "2026-08-10T12:22:39.000Z"
+language: "zh-Hans"
 ---
 
 > 簡単なことを丁寧に
