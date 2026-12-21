@@ -2,7 +2,7 @@
 id: "pst_01krjjr74afvm8sahvnjhwc8p4"
 title: "About"
 date: "2026-05-14T06:28:28.000Z"
-updated: "2026-06-08T17:32:32.000Z"
+updated: "2026-12-21T16:37:23.000Z"
 slug: "about"
 type: "post"
 feed_id: "https://jianbo.jant.blog/about"
@@ -20,7 +20,7 @@ language: "zh-Hans"
 
 学过日语，做过翻译，现在靠写代码谋生。
 
-我住在日本，喜欢读书、写作、跑步，也喜欢做一些自己觉得有意思的小软件。
+我住在日本，喜欢读书、写作、[跑步](https://wjianbo.github.io/running_page/)，也喜欢做一些自己觉得有意思的小软件。
 
 这里没有明确的主题。
 
